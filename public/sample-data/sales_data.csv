@@ -1,0 +1,71 @@
+order_id,product,region,quantity,unit_price,total,discount,customer_type
+ORD001,Laptop Pro 15,North,2,1299.99,2599.98,0.05,enterprise
+ORD002,Wireless Mouse,East,10,29.99,299.90,0.00,retail
+ORD003,Office Chair,West,3,349.00,1047.00,0.10,enterprise
+ORD004,USB Hub,South,15,24.99,374.85,0.00,retail
+ORD005,Monitor 27in,North,5,449.99,2249.95,0.08,enterprise
+ORD006,Keyboard Mechanical,East,8,89.99,719.92,0.05,retail
+ORD007,Standing Desk,West,1,799.00,799.00,0.15,enterprise
+ORD008,Webcam HD,South,12,59.99,719.88,0.00,retail
+ORD009,Laptop Pro 15,East,1,1299.99,1299.99,0.00,retail
+ORD010,Headphones ANC,North,6,199.99,1199.94,0.10,enterprise
+ORD011,USB Hub,West,20,24.99,499.80,0.00,retail
+ORD012,Office Chair,South,2,349.00,698.00,0.12,enterprise
+ORD013,Monitor 27in,North,3,449.99,1349.97,0.00,retail
+ORD014,Wireless Mouse,East,,29.99,,0.05,retail
+ORD015,Laptop Pro 15,West,4,1299.99,5199.96,0.20,enterprise
+ORD016,Keyboard Mechanical,South,6,89.99,539.94,0.00,retail
+ORD017,Webcam HD,North,9,59.99,539.91,0.05,enterprise
+ORD018,Standing Desk,East,2,799.00,1598.00,0.10,enterprise
+ORD019,Headphones ANC,West,4,199.99,799.96,0.00,retail
+ORD020,USB Hub,South,25,24.99,624.75,0.00,retail
+ORD021,Monitor 27in,North,7,449.99,3149.93,0.05,enterprise
+ORD022,Office Chair,East,1,349.00,349.00,0.00,retail
+ORD023,Laptop Pro 15,West,10,1299.99,12999.90,0.25,enterprise
+ORD024,Wireless Mouse,South,5,29.99,149.95,0.00,retail
+ORD025,Keyboard Mechanical,North,3,89.99,269.97,0.00,retail
+ORD026,Webcam HD,East,15,59.99,899.85,0.08,enterprise
+ORD027,Standing Desk,West,,799.00,,0.15,enterprise
+ORD028,Headphones ANC,South,2,199.99,399.98,0.00,retail
+ORD029,Monitor 27in,North,4,449.99,1799.96,0.10,enterprise
+ORD030,USB Hub,East,30,24.99,749.70,0.00,retail
+ORD031,Laptop Pro 15,South,3,1299.99,3899.97,0.05,enterprise
+ORD032,Office Chair,North,4,349.00,1396.00,0.12,enterprise
+ORD033,Wireless Mouse,West,18,29.99,539.82,0.00,retail
+ORD034,Keyboard Mechanical,East,9,89.99,809.91,0.05,retail
+ORD035,Webcam HD,South,7,59.99,419.93,0.00,retail
+ORD036,Laptop Pro 15,North,1,1299.99,1299.99,0.00,retail
+ORD037,Standing Desk,West,3,799.00,2397.00,0.15,enterprise
+ORD038,Monitor 27in,South,2,449.99,899.98,0.00,retail
+ORD039,Headphones ANC,North,8,199.99,1599.92,0.10,enterprise
+ORD040,USB Hub,East,40,24.99,999.60,0.02,enterprise
+ORD041,Laptop Pro 15,West,2,1299.99,2599.98,0.08,enterprise
+ORD042,Office Chair,South,,349.00,,0.00,retail
+ORD043,Keyboard Mechanical,North,12,89.99,1079.88,0.05,enterprise
+ORD044,Webcam HD,East,5,59.99,299.95,0.00,retail
+ORD045,Monitor 27in,West,6,449.99,2699.94,0.12,enterprise
+ORD046,Wireless Mouse,South,22,29.99,659.78,0.00,retail
+ORD047,Standing Desk,North,1,799.00,799.00,0.00,retail
+ORD048,Headphones ANC,East,3,199.99,599.97,0.05,retail
+ORD049,USB Hub,West,50,24.99,1249.50,0.05,enterprise
+ORD050,Laptop Pro 15,South,100,1299.99,129999.00,0.30,enterprise
+ORD051,Office Chair,North,6,349.00,2094.00,0.10,enterprise
+ORD052,Keyboard Mechanical,West,7,89.99,629.93,0.00,retail
+ORD053,Webcam HD,South,11,59.99,659.89,0.05,enterprise
+ORD054,Monitor 27in,North,1,449.99,449.99,0.00,retail
+ORD055,Wireless Mouse,East,14,29.99,419.86,0.00,retail
+ORD056,Laptop Pro 15,West,3,1299.99,3899.97,0.10,enterprise
+ORD057,Standing Desk,South,2,799.00,1598.00,0.15,enterprise
+ORD058,Headphones ANC,North,5,199.99,999.95,0.00,retail
+ORD059,USB Hub,East,35,24.99,874.65,0.02,enterprise
+ORD060,Monitor 27in,West,8,449.99,3599.92,0.08,enterprise
+ORD061,Laptop Pro 15,North,1,9999.99,9999.99,0.00,unknown
+ORD062,Office Chair,South,3,349.00,1047.00,0.00,retail
+ORD063,Keyboard Mechanical,East,4,89.99,359.96,0.05,retail
+ORD064,Webcam HD,West,8,59.99,479.92,0.00,retail
+ORD065,Wireless Mouse,North,11,29.99,329.89,0.00,retail
+ORD066,Headphones ANC,South,6,199.99,1199.94,0.10,enterprise
+ORD067,Standing Desk,East,4,799.00,3196.00,0.20,enterprise
+ORD068,USB Hub,West,28,24.99,699.72,0.00,retail
+ORD069,Monitor 27in,North,5,449.99,2249.95,0.05,enterprise
+ORD070,Laptop Pro 15,East,2,1299.99,2599.98,0.08,enterprise

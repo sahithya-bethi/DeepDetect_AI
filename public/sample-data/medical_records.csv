@@ -1,0 +1,61 @@
+patient_id,age,diagnosis,blood_pressure,glucose_level,cholesterol,medication,visit_date
+PAT001,45,Hypertension,145/92,98,210,Lisinopril,2024-01-10
+PAT002,67,Type 2 Diabetes,130/85,285,240,Metformin,2024-01-10
+PAT003,34,Healthy,118/76,92,175,,2024-01-10
+PAT004,72,Heart Disease,160/100,110,320,Atorvastatin,2024-01-11
+PAT005,28,Anxiety,122/80,88,185,Sertraline,2024-01-11
+PAT006,55,Hypertension,150/95,105,225,Amlodipine,2024-01-11
+PAT007,41,Healthy,120/78,90,180,,2024-01-12
+PAT008,63,Type 2 Diabetes,138/88,310,255,Insulin,2024-01-12
+PAT009,19,Asthma,115/72,85,160,Albuterol,2024-01-12
+PAT010,78,Heart Disease,170/108,115,350,Metoprolol,2024-01-13
+PAT011,52,Hypertension,148/93,102,215,Losartan,2024-01-13
+PAT012,36,Healthy,116/74,91,172,,2024-01-13
+PAT013,69,Type 2 Diabetes,,295,248,Metformin,2024-01-14
+PAT014,44,Depression,124/82,94,190,Fluoxetine,2024-01-14
+PAT015,81,Stroke,185/115,125,380,Warfarin,2024-01-14
+PAT016,57,Hypertension,155/98,108,230,Hydrochlorothiazide,2024-01-15
+PAT017,32,Healthy,119/77,89,178,,2024-01-15
+PAT018,74,Heart Disease,165/105,118,340,Clopidogrel,2024-01-15
+PAT019,48,Type 2 Diabetes,135/86,270,242,Glipizide,2024-01-16
+PAT020,25,Anxiety,120/79,87,170,Lorazepam,2024-01-16
+PAT021,60,Hypertension,152/96,106,220,Lisinopril,2024-01-16
+PAT022,39,Healthy,,88,182,,2024-01-17
+PAT023,85,Dementia,140/90,100,195,Donepezil,2024-01-17
+PAT024,53,Heart Disease,158/100,112,315,Nitroglycerin,2024-01-17
+PAT025,29,Asthma,117/75,86,165,Fluticasone,2024-01-18
+PAT026,66,Type 2 Diabetes,142/90,320,260,Insulin,2024-01-18
+PAT027,43,Depression,123/81,93,188,Bupropion,2024-01-18
+PAT028,77,Hypertension,162/102,117,235,Valsartan,2024-01-19
+PAT029,35,Healthy,118/76,90,176,,2024-01-19
+PAT030,70,Heart Disease,168/107,120,360,Atorvastatin,2024-01-19
+PAT031,50,Hypertension,147/92,103,212,Amlodipine,2024-01-20
+PAT032,23,Healthy,114/71,84,158,,2024-01-20
+PAT033,64,Type 2 Diabetes,,280,245,Metformin,2024-01-20
+PAT034,38,Anxiety,121/80,91,183,Alprazolam,2024-01-21
+PAT035,80,Stroke,182/112,122,370,Aspirin,2024-01-21
+PAT036,56,Hypertension,153/97,107,228,Losartan,2024-01-21
+PAT037,31,Healthy,117/75,88,174,,2024-01-22
+PAT038,73,Heart Disease,167/106,119,345,Metoprolol,2024-01-22
+PAT039,47,Type 2 Diabetes,133/85,265,238,Sitagliptin,2024-01-22
+PAT040,26,Asthma,116/73,85,163,Montelukast,2024-01-23
+PAT041,59,Hypertension,149/94,104,218,Ramipril,2024-01-23
+PAT042,150,Unknown,200/140,500,600,Unknown,2024-01-23
+PAT043,42,Depression,122/80,92,186,Venlafaxine,2024-01-24
+PAT044,76,Dementia,138/88,98,192,Memantine,2024-01-24
+PAT045,54,Heart Disease,156/99,111,308,Rivaroxaban,2024-01-24
+PAT046,30,Healthy,119/77,89,179,,2024-01-25
+PAT047,68,Type 2 Diabetes,140/89,305,252,Insulin,2024-01-25
+PAT048,37,Anxiety,,90,181,Buspirone,2024-01-25
+PAT049,79,Hypertension,164/103,118,240,Spironolactone,2024-01-26
+PAT050,24,Healthy,115/72,85,161,,2024-01-26
+PAT051,62,Heart Disease,160/101,115,330,Digoxin,2024-01-26
+PAT052,49,Type 2 Diabetes,136/87,275,244,Empagliflozin,2024-01-27
+PAT053,33,Asthma,118/76,87,167,Salmeterol,2024-01-27
+PAT054,71,Stroke,178/110,121,365,Clopidogrel,2024-01-27
+PAT055,46,Hypertension,146/91,101,208,Lisinopril,2024-01-28
+PAT056,27,Healthy,116/74,86,170,,2024-01-28
+PAT057,65,Type 2 Diabetes,143/91,315,258,Metformin,2024-01-28
+PAT058,58,Depression,125/83,95,192,Escitalopram,2024-01-29
+PAT059,82,Heart Disease,172/110,123,375,Warfarin,2024-01-29
+PAT060,40,Healthy,,88,177,,2024-01-29

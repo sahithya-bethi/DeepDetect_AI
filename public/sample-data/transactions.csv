@@ -1,0 +1,71 @@
+transaction_id,amount,merchant,category,location,timestamp,card_type,status
+TXN001,45.23,Starbucks,Food & Drink,New York NY,2024-01-15 08:23:11,Visa,completed
+TXN002,1250.00,Amazon,Shopping,Seattle WA,2024-01-15 09:45:33,Mastercard,completed
+TXN003,89.99,Shell Gas Station,Fuel,Chicago IL,2024-01-15 10:12:05,Visa,completed
+TXN004,15.50,McDonald's,Food & Drink,Houston TX,2024-01-15 11:30:22,Amex,completed
+TXN005,3200.00,Best Buy,Electronics,Los Angeles CA,2024-01-15 12:05:47,Visa,completed
+TXN006,22.75,Uber,Transportation,New York NY,2024-01-15 13:18:09,Mastercard,completed
+TXN007,,Walmart,Groceries,Phoenix AZ,2024-01-15 14:00:00,Visa,pending
+TXN008,178.40,Whole Foods,Groceries,Boston MA,2024-01-15 14:33:51,Amex,completed
+TXN009,9999.99,Unknown Merchant,Uncategorized,,2024-01-15 15:01:23,Visa,flagged
+TXN010,34.00,Netflix,Entertainment,San Diego CA,2024-01-15 15:45:00,Mastercard,completed
+TXN011,560.00,Delta Airlines,Travel,Atlanta GA,2024-01-15 16:20:14,Visa,completed
+TXN012,12.99,Spotify,Entertainment,Miami FL,2024-01-15 17:05:33,Mastercard,completed
+TXN013,245.00,Nordstrom,Shopping,Seattle WA,2024-01-15 17:50:22,Amex,completed
+TXN014,8.50,Dunkin Donuts,Food & Drink,Boston MA,2024-01-15 18:30:11,Visa,completed
+TXN015,15000.00,Jewelry Palace,Shopping,Las Vegas NV,2024-01-15 19:10:05,Amex,flagged
+TXN016,67.34,CVS Pharmacy,Health,Philadelphia PA,2024-01-15 20:00:00,Visa,completed
+TXN017,430.00,Marriott Hotels,Travel,Orlando FL,2024-01-15 20:45:19,Mastercard,completed
+TXN018,23.10,Chipotle,Food & Drink,Denver CO,2024-01-15 21:15:44,Visa,completed
+TXN019,,Lyft,Transportation,San Francisco CA,2024-01-15 22:00:00,Mastercard,failed
+TXN020,99.00,Adobe Creative,Software,Portland OR,2024-01-15 22:30:55,Visa,completed
+TXN021,5.75,7-Eleven,Food & Drink,Dallas TX,2024-01-16 06:15:00,Mastercard,completed
+TXN022,320.00,Apple Store,Electronics,New York NY,2024-01-16 07:00:33,Amex,completed
+TXN023,18.90,Panera Bread,Food & Drink,Chicago IL,2024-01-16 08:10:22,Visa,completed
+TXN024,750.00,United Airlines,Travel,Houston TX,2024-01-16 09:05:11,Mastercard,completed
+TXN025,42.00,Target,Shopping,Minneapolis MN,2024-01-16 10:00:00,Visa,completed
+TXN026,0.01,Test Merchant,Uncategorized,Unknown,2024-01-16 10:30:00,Visa,flagged
+TXN027,1890.00,Tiffany & Co,Shopping,Beverly Hills CA,2024-01-16 11:15:33,Amex,completed
+TXN028,55.60,Kroger,Groceries,Atlanta GA,2024-01-16 12:00:00,Mastercard,completed
+TXN029,340.00,Airbnb,Travel,,2024-01-16 12:45:22,Visa,completed
+TXN030,29.99,Hulu,Entertainment,Phoenix AZ,2024-01-16 13:30:00,Mastercard,completed
+TXN031,88.00,Home Depot,Home Improvement,Charlotte NC,2024-01-16 14:15:11,Visa,completed
+TXN032,450.00,REI,Sports,Seattle WA,2024-01-16 15:00:00,Amex,completed
+TXN033,6.50,Subway,Food & Drink,Portland OR,2024-01-16 15:45:33,Visa,completed
+TXN034,27800.00,Car Dealership,Automotive,Detroit MI,2024-01-16 16:00:00,Amex,completed
+TXN035,112.00,Walgreens,Health,Miami FL,2024-01-16 16:30:22,Mastercard,completed
+TXN036,19.99,Disney+,Entertainment,Orlando FL,2024-01-16 17:00:00,Visa,completed
+TXN037,,Trader Joe's,Groceries,Los Angeles CA,2024-01-16 17:45:00,Mastercard,pending
+TXN038,3400.00,Samsung Store,Electronics,San Jose CA,2024-01-16 18:30:11,Amex,completed
+TXN039,47.25,Olive Garden,Food & Drink,Columbus OH,2024-01-16 19:15:00,Visa,completed
+TXN040,680.00,Hilton Hotels,Travel,New Orleans LA,2024-01-16 20:00:33,Mastercard,completed
+TXN041,14.30,Five Guys,Food & Drink,Washington DC,2024-01-16 20:45:00,Visa,completed
+TXN042,0.00,Refund Processing,,New York NY,2024-01-16 21:00:00,Visa,refunded
+TXN043,2250.00,Louis Vuitton,Shopping,Miami FL,2024-01-16 21:30:22,Amex,completed
+TXN044,36.80,Costco,Groceries,Kirkland WA,2024-01-16 22:00:00,Visa,completed
+TXN045,500.00,Venmo Transfer,Transfer,,2024-01-17 06:00:00,Mastercard,completed
+TXN046,73.50,Buffalo Wild Wings,Food & Drink,Indianapolis IN,2024-01-17 07:15:33,Visa,completed
+TXN047,1100.00,Booking.com,Travel,Austin TX,2024-01-17 08:00:00,Mastercard,completed
+TXN048,28.40,Panda Express,Food & Drink,Las Vegas NV,2024-01-17 09:00:00,Visa,completed
+TXN049,,Casino Royale,Entertainment,Las Vegas NV,2024-01-17 10:00:00,Amex,flagged
+TXN050,195.00,Sephora,Beauty,San Francisco CA,2024-01-17 10:45:11,Mastercard,completed
+TXN051,8900.00,Rolex Boutique,Shopping,New York NY,2024-01-17 11:30:00,Amex,flagged
+TXN052,52.10,PetSmart,Pets,Denver CO,2024-01-17 12:15:33,Visa,completed
+TXN053,16.75,Taco Bell,Food & Drink,Phoenix AZ,2024-01-17 13:00:00,Mastercard,completed
+TXN054,290.00,Expedia,Travel,Chicago IL,2024-01-17 13:45:22,Visa,completed
+TXN055,44.00,IKEA,Home Improvement,Houston TX,2024-01-17 14:30:00,Amex,completed
+TXN056,0.99,App Store,Software,Cupertino CA,2024-01-17 15:00:00,Visa,completed
+TXN057,1600.00,Gucci,Shopping,,2024-01-17 15:45:11,Amex,completed
+TXN058,38.20,Chick-fil-A,Food & Drink,Nashville TN,2024-01-17 16:30:00,Visa,completed
+TXN059,850.00,Sony Electronics,Electronics,Los Angeles CA,2024-01-17 17:00:00,Mastercard,completed
+TXN060,21.50,Domino's Pizza,Food & Drink,Cleveland OH,2024-01-17 17:45:33,Visa,completed
+TXN061,999.00,Microsoft Store,Software,Redmond WA,2024-01-17 18:30:00,Mastercard,completed
+TXN062,60.00,Planet Fitness,Health,Tampa FL,2024-01-17 19:00:00,Visa,completed
+TXN063,,Shell Gas Station,Fuel,Dallas TX,2024-01-17 19:45:00,Mastercard,failed
+TXN064,4500.00,Unknown Offshore,Uncategorized,International,2024-01-17 20:00:00,Visa,flagged
+TXN065,135.00,Cheesecake Factory,Food & Drink,Boston MA,2024-01-17 20:45:22,Amex,completed
+TXN066,78.90,Barnes & Noble,Shopping,Portland OR,2024-01-17 21:30:00,Mastercard,completed
+TXN067,22000.00,Private Transfer,Transfer,Cayman Islands,2024-01-17 22:00:00,Amex,flagged
+TXN068,49.99,Hulu,Entertainment,Seattle WA,2024-01-18 06:00:00,Visa,completed
+TXN069,310.00,American Eagle,Shopping,Minneapolis MN,2024-01-18 07:00:00,Mastercard,completed
+TXN070,17.45,Wendy's,Food & Drink,Columbus OH,2024-01-18 08:00:00,Visa,completed

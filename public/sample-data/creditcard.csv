@@ -1,0 +1,66 @@
+txn_id,card_number_last4,amount,merchant_type,country,hour,is_flagged,device
+CC001,4521,32.50,Grocery,US,14,0,mobile
+CC002,7834,125.00,Restaurant,US,19,0,web
+CC003,2291,89.99,Gas Station,US,8,0,mobile
+CC004,9103,4500.00,Electronics,RU,3,1,unknown
+CC005,4521,18.75,Coffee Shop,US,9,0,mobile
+CC006,6672,240.00,Airline,US,11,0,web
+CC007,3345,55.20,Grocery,CA,16,0,mobile
+CC008,7834,12.00,Fast Food,US,12,0,mobile
+CC009,1189,8900.00,Jewelry,NG,2,1,unknown
+CC010,4521,67.30,Pharmacy,US,15,0,web
+CC011,8823,310.00,Hotel,US,13,0,web
+CC012,2291,23.45,Restaurant,US,20,0,mobile
+CC013,5567,780.00,Electronics,US,17,0,web
+CC014,9103,0.01,Test,XX,4,1,unknown
+CC015,4521,44.60,Gas Station,US,7,0,mobile
+CC016,7834,198.00,Clothing,US,14,0,web
+CC017,3345,1200.00,Online Shopping,CN,1,1,unknown
+CC018,6672,15.80,Coffee Shop,US,8,0,mobile
+CC019,1189,380.00,Entertainment,US,21,0,web
+CC020,8823,56.90,Grocery,US,16,0,mobile
+CC021,4521,2300.00,Jewelry,US,10,0,web
+CC022,2291,,Pharmacy,US,13,0,mobile
+CC023,5567,95.00,Restaurant,US,19,0,mobile
+CC024,9103,15000.00,Wire Transfer,KP,0,1,unknown
+CC025,4521,28.40,Fast Food,US,12,0,mobile
+CC026,7834,450.00,Hotel,MX,23,1,unknown
+CC027,3345,72.30,Gas Station,US,8,0,mobile
+CC028,6672,188.00,Clothing,US,15,0,web
+CC029,1189,39.99,Streaming,US,18,0,web
+CC030,8823,5600.00,Electronics,UA,5,1,unknown
+CC031,4521,21.50,Coffee Shop,US,9,0,mobile
+CC032,2291,340.00,Airline,US,11,0,web
+CC033,5567,14.25,Fast Food,US,13,0,mobile
+CC034,9103,88.00,Pharmacy,US,16,0,mobile
+CC035,4521,1890.00,Online Shopping,US,10,0,web
+CC036,7834,,Restaurant,US,20,0,mobile
+CC037,3345,260.00,Entertainment,US,17,0,web
+CC038,6672,42.80,Grocery,US,15,0,mobile
+CC039,1189,9800.00,Crypto Exchange,RU,3,1,unknown
+CC040,8823,78.50,Gas Station,US,7,0,mobile
+CC041,4521,155.00,Clothing,US,14,0,web
+CC042,2291,25.60,Coffee Shop,US,10,0,mobile
+CC043,5567,620.00,Hotel,US,12,0,web
+CC044,9103,33.70,Fast Food,US,18,0,mobile
+CC045,4521,4200.00,Electronics,BR,4,1,unknown
+CC046,7834,110.00,Pharmacy,US,15,0,web
+CC047,3345,,Grocery,US,16,0,mobile
+CC048,6672,380.00,Online Shopping,US,11,0,web
+CC049,1189,19.99,Streaming,US,20,0,web
+CC050,8823,7500.00,Jewelry,NG,2,1,unknown
+CC051,4521,52.30,Restaurant,US,19,0,mobile
+CC052,2291,165.00,Clothing,US,14,0,web
+CC053,5567,31.40,Gas Station,US,8,0,mobile
+CC054,9103,2200.00,Electronics,US,16,0,web
+CC055,4521,11.50,Coffee Shop,US,9,0,mobile
+CC056,7834,490.00,Hotel,US,13,0,web
+CC057,3345,68.20,Pharmacy,US,15,0,mobile
+CC058,6672,12500.00,Wire Transfer,IR,1,1,unknown
+CC059,1189,44.00,Entertainment,US,21,0,web
+CC060,8823,,Fast Food,US,12,0,mobile
+CC061,4521,290.00,Airline,US,10,0,web
+CC062,2291,37.80,Grocery,US,17,0,mobile
+CC063,5567,3300.00,Jewelry,US,14,0,web
+CC064,9103,88.50,Restaurant,US,19,0,mobile
+CC065,4521,0.00,Declined,US,23,1,mobile
